@@ -11,7 +11,7 @@ PigeonBox（文件快递柜，匿名口令分享文本/文件）的 **铁威马 
 - JWT 密钥首启自动生成并持久化到数据目录，重启/升级不丢
 - 开机自启：编排内已置 `restart: unless-stopped`（另请把 Docker 应用设为自动启动）
 - 默认关闭开放注册（NAS 场景，管理员建号）
-- 设备直传：server 镜像自 1.21.0 起随包 p2pc，compose 部署即具设备直传能力；admin「系统配置→P2P」分区热启停联邦与设备直传
+- 设备直传：server 镜像自 3.0.0 起不再随包 `p2pc`，compose 形态不含内置设备直传（设备间直传请使用独立应用 [PigeonBeam](https://github.com/pigeonbox/p2p)；联邦路由可在管理台「系统配置→P2P」热启停）
 
 > TOS 没有免审的第三方应用通道：应用中心手动安装只收 `.tpk`/`.deb`，TOS 7 官方
 > Docker 应用包（4 文件）走平台送审且**拒收 ghcr 镜像**——为二期路线（见 [tos7/](./tos7/README.md)）；
